@@ -1,5 +1,11 @@
-The license is as follows.
+CODE: GPL-3.0-only (https://www.gnu.org/licenses/gpl-3.0.html)
 
-Code for suspicious scarab init.lua derived from mesecons_wallever in voxelibre, written by Wuzzy and Jeija under GNU GPLv3.
-Off state is a texture made by Herowl, on state a texture derived from the texture by Herowl under GNU GPLv3 from voxelibre.
-Model of both off and on made by Herowl under GNU GPLv3.
+init.lua: Copyright (C) 2026 Aeonovyli , modified from mesecons_walllever in VoxeLibre, by Jeija, Wuzzy and other VoxeLibre contributors, licensed GPL-3.0-or-later: https://git.minetest.land/VoxeLibre/VoxeLibre/src/branch/master/mods/ITEMS/REDSTONE/mesecons_walllever/init.lua
+
+All media is by Delta, from VoxeLibre (https://git.minetest.land/VoxeLibre/VoxeLibre), licensed CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)
+
+* textures/suspicious_scarab.png: copy of vl_deco_scarab.png
+* textures/suspicious_scarab_light_off.png: copy of vl_deco_scarab.png
+* textures/suspicious_scarab_light_on.png: modified from vl_deco_scarab.png https://git.minetest.land/VoxeLibre/VoxeLibre/src/branch/master/textures/vl_deco_scarab.png
+* models/suspicious_scarab_off.obj: copy of vl_deco_scarab.obj
+models/suspicious_scarab_on.obj: copy of vl_deco_scarab.obj https://git.minetest.land/VoxeLibre/VoxeLibre/src/branch/master/mods/ITEMS/vl_deco/models/vl_deco_scarab.obj
